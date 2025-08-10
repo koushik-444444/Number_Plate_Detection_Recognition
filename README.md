@@ -5,6 +5,7 @@
 
 - Clone the repository
 ```
+git clone https://github.com/koushik-444444/Number_Plate_Detection_Recognition.git
 ```
 - Goto the cloned folder.
 ```
